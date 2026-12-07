@@ -39,6 +39,8 @@
 12. &nbsp;&nbsp; [실습 11a 주피터 노트북](https://colab.research.google.com/github/combio-dku/mlbi-workshop/blob/main/Notebooks/ML_practice_11a_Transformer_sentence_classification.ipynb): Transformer 응용: 네이버 영화 댓글의 긍정·부정 분류
 13. &nbsp;&nbsp; [실습 11b 주피터 노트북](https://colab.research.google.com/github/combio-dku/mlbi-workshop/blob/main/Notebooks/ML_practice_11b_Transformer_cifar10_masked_image_reconstruction.ipynb): Transformer 응용: CIFAR-10 기반 Masked Image Reconstruction
 14. &nbsp;&nbsp; [실습 11c 주피터 노트북](https://colab.research.google.com/github/combio-dku/mlbi-workshop/blob/main/Notebooks/ML_practice_11c_Transformer_wikitext2_masked_language_modeling.ipynb): Transformer 응용: WikiText-2 기반 Masked Language Modeling (서브워드 토큰화, 가려진 토큰 복원)
+15. &nbsp;&nbsp; [실습 12a 주피터 노트북](https://colab.research.google.com/github/combio-dku/mlbi-workshop/blob/main/Notebooks/ML_practice_12a_Unet_segmentation_pet_image.ipynb): U-Net 응용: Oxford-IIIT Pet 반려동물 영역 분할
+16. &nbsp;&nbsp; [실습 12b 주피터 노트북](https://colab.research.google.com/github/combio-dku/mlbi-workshop/blob/main/Notebooks/ML_practice_12b_Unet_segmentation_BBBC039.ipynb): U-Net 응용: BBBC039 형광 현미경 영상의 세포핵 영역 분할
 
 - &nbsp;&nbsp; [실습 A1 주피터 노트북](https://colab.research.google.com/github/combio-dku/mlbi-workshop/blob/main/Notebooks/ML_practice_02_regression_G2F_gridsearch.ipynb): Genome-to-Field 회귀분석 예제
 
